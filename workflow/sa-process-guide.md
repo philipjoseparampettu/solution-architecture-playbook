@@ -10,6 +10,14 @@ Putting functional requirements and Non-Functional Requirements (NFRs) ahead of 
 - ADRs during design (not just at the end): Record high-impact or hard-to-reverse choices in MADR format as decisions are made so the SAD stays concise and rationale is preserved.
 - Rollout & lifecycle governance after writing the doc: Pair risky changes with tested rollback steps, post-deploy verification gates, and revisit triggers.
 
+## Progressive Disclosure: Rule of Thumb (Avoid Template Bloat)
+The SAD is the summary hub; the other templates are zoom-in working artifacts. Do not duplicate full matrices or runbooks inside the SAD—keep a brief summary and link out.
+
+- Small project, script, or internal tool: Start with an ADR (or short SAD); skip standalone matrices and rollout checklists.
+- New system, platform build, or SaaS onboarding: SAD + ADRs (plus an NFR Matrix when comparing vendors or sizing capacity).
+- External exposure, new auth/OAuth, or sensitive/PII data: Add a Threat Model for each trust-boundary crossing.
+- Risky migration, DB change, or major upgrade: Add a Rollout & Rollback Plan before touching production.
+
 ## 10-Step Solution Architecture Lifecycle
 
 1. Frame Business Context, Goals & Scope: Define why the solution exists, what success looks like, who the stakeholders are, and explicit non-goals (what is out of scope).
