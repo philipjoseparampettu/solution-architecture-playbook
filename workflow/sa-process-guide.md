@@ -30,3 +30,10 @@ The SAD is the summary hub; the other templates are zoom-in working artifacts. D
 8. Write the Solution Architecture Document (SAD): Synthesize the design into `templates/sad-template.md`, linking out to NFRs, threat model, and ADRs.
 9. Architecture Review & Stakeholder Sign-Off: Walk stakeholders, security, and operations through the SAD and open questions, and formally accept residual risks.
 10. Rollout, Validation & Lifecycle Governance: Prepare `templates/rollout-rollback-template.md` for risky changes, verify NFRs after deployment, and set revisit triggers.
+
+## Documentation Freshness & Diagram Governance
+- Maintain one living baseline SAD per domain/system; treat project specs as deltas and merge or archive them after release.
+- Tie documentation updates to existing gates (PR checklists, ARB reviews, change tickets) with an explicit owner and review date.
+- Prefer a single architecture-as-code model (e.g., Structurizr DSL with `include`/`exclude` and lifecycle tags) over per-change redraws.
+- Validate DSL changes with loose, path-triggered or federated checks (syntax, required tags, non-empty views, boundary rules) rather than blocking every app repo on unrelated edits.
+- For SaaS/COTS systems without code repos, enforce drift accountability through central architecture ownership, `CODEOWNERS`, and change-record links.
