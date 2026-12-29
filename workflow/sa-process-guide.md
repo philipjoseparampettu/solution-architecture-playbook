@@ -37,3 +37,11 @@ The SAD is the summary hub; the other templates are zoom-in working artifacts. D
 - Prefer a single architecture-as-code model (e.g., Structurizr DSL with `include`/`exclude` and lifecycle tags) over per-change redraws.
 - Validate DSL changes with loose, path-triggered or federated checks (syntax, required tags, non-empty views, boundary rules) rather than blocking every app repo on unrelated edits.
 - For SaaS/COTS systems without code repos, enforce drift accountability through central architecture ownership, `CODEOWNERS`, and change-record links.
+
+## Additional Conditional Checks (Use Only When Applicable)
+Fold these into the SAD or Rollout/Rollback plan rather than creating extra standalone documents:
+- **API, Event & Integration Contracts (Optional):** Link OpenAPI/AsyncAPI specs, versioning, idempotency, and retry/DLQ rules for cross-system or SaaS integrations.
+- **Data Lifecycle & Ownership (Optional):** Define Source of Truth, PII/PHI classification, and retention/purge rules when data crosses compliance or multi-system boundaries.
+- **FinOps & Cost Watchpoints (Optional):** Track ongoing cost drivers (seats, egress, storage, API/AI spend) and budget alerts for paid or metered platforms.
+- **Day 2 Support Model (Optional):** Confirm Tier 1–3 ownership, alert routing, and key maintenance runbooks before go-live.
+- **Decommissioning / Sunset (Optional):** Add a short sunset checklist whenever replacing or retiring a legacy system or SaaS contract.

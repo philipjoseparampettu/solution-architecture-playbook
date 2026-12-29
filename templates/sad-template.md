@@ -78,3 +78,15 @@
 ## 10. Open Questions
 - [ ] {Question 1 — Owner / Target Date}
 - [ ] {Question 2 — Owner / Target Date}
+
+## Data Architecture & Integration Contracts (Optional - Include for Multi-System or PII/SaaS Designs)
+- **Source of Truth (SoT):** Which system is authoritative for each core entity/record?
+- **Data Classification & PII/PHI:** Public / Internal / Confidential / Restricted
+- **Retention, Archival & Purge:** Retention window, legal holds, and deletion triggers
+- **Interface Contracts:** Link to OpenAPI/AsyncAPI specs, webhook schemas, versioning policy, idempotency, rate limits, and retry/DLQ behavior
+
+## FinOps & Day 2 Operational Readiness (Optional - Include for Production / Paid Platforms)
+- **Ongoing Cost Drivers:** Per-seat licensing growth, storage/egress curves, or API/AI token spend
+- **Cost Guardrails:** Budget alerts, scaling caps, or quota thresholds
+- **Support Model & Ownership:** Tier 1–3 / on-call owner, SLOs, and what alerts actually page a human
+- **Key Day 2 Runbooks:** Certificate rotation, secret expiry, failover, and vendor-outage fallback

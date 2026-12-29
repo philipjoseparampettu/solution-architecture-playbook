@@ -43,3 +43,12 @@
 ## 6. Post-Change Follow-Up
 - [ ] Document outcome / lessons learned in `docs/adr/` if design changed
 - [ ] Remove temporary snapshot files after 7 days of stable operation
+
+## Day 2 Handoff & Decommissioning (Optional - Include for Major Launches or Legacy Sunsets)
+- **Day 2 Verification:** On-call/support owner briefed, alert routing tested, budget/quota alerts active
+- **Decommissioning / Sunset Checklist (if retiring an old app or SaaS):**
+  - [ ] Read-only freeze announced and verified
+  - [ ] Final data export and compliant archival completed
+  - [ ] IAM/SSO, API keys, webhooks, and service accounts revoked
+  - [ ] DNS records, firewall/tunnel rules, and monitoring checks removed
+  - [ ] Contract/licensing termination notice window confirmed
