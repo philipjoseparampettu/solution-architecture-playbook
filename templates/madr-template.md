@@ -12,6 +12,11 @@ tags: ["{security | storage | network | data | cloud}"]
 > **When to use:** Any significant technical, security, storage, or tooling decision with long-term impact or meaningful tradeoffs.
 > **Why:** Captures *why* a choice was made so future audits and upgrades don't repeat past mistakes.
 > **How:** Copy to `docs/adr/XXXX-slug.md`, fill all sections, keep old ADRs immutable (supersede rather than delete).
+>
+> **Lifecycle:**
+> - **Options Analysis:** Context + Options + Score + Recommendation *(exploratory & editable)*
+> - **ADR (`Proposed`):** Draft & editable *(links or summarizes Options Analysis + takes a stand on the recommendation, awaiting yes/no approval)*
+> - **ADR (`Accepted`):** Finalized & immutable *(committed decision + options analyzed + accepted consequences; never overwritten—only `Superseded` later by a new ADR)*
 
 ## Context and Problem Statement
 {Describe the technical or business context, constraints, and the specific problem that needs a decision. Include measurable drivers such as budget, quota limits, latency, compliance, or operational overhead.}
@@ -53,6 +58,7 @@ tags: ["{security | storage | network | data | cloud}"]
 - **Bad:** {Risk or failure mode left unaddressed}
 
 ## More Information
+- **Options Analysis:** {Link to full Options Analysis doc, or "Inline above" for smaller decisions}
 - **Related ADRs:** {Links to ADR-YYYY}
 - **References:** {Links to runbooks, vendor docs, RFCs, or benchmarks}
 - **Revisit Trigger:** {Condition under which this decision should be re-evaluated, e.g., data exceeds X GB or team grows beyond Y users}
